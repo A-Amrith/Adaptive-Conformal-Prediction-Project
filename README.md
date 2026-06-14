@@ -1,2 +1,2 @@
 # Adaptive-Conformal-Prediction-Project
-(Ongoing, will be updated soon)
+Research project currently under active development. Code, experiments, and documentation will be added progressively.
